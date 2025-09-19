@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Ali - Network Engineer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold text-orange-600">Ahmed Ali</a>
+            <ul class="hidden md:flex space-x-6 text-gray-600">
+                <li><a href="#about" class="hover:text-orange-600 transition duration-300">About Me</a></li>
+                <li><a href="#services" class="hover:text-orange-600 transition duration-300">Services</a></li>
+                <li><a href="#portfolio" class="hover:text-orange-600 transition duration-300">Portfolio</a></li>
+                <li><a href="#contact" class="hover:text-orange-600 transition duration-300">Contact</a></li>
+            </ul>
+            <div class="md:hidden">
+                <button id="menu-button" class="text-gray-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg pb-4">
+            <ul class="flex flex-col items-center space-y-4 text-gray-600">
+                <li><a href="#about" class="block w-full text-center py-2 hover:text-orange-600 transition duration-300">About Me</a></li>
+                <li><a href="#services" class="block w-full text-center py-2 hover:text-orange-600 transition duration-300">Services</a></li>
+                <li><a href="#portfolio" class="block w-full text-center py-2 hover:text-orange-600 transition duration-300">Portfolio</a></li>
+                <li><a href="#contact" class="block w-full text-center py-2 hover:text-orange-600 transition duration-300">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gray-100 py-20 md:py-32">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                    I'm a Network Engineer, <br>Ahmed Ali Ahmed
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-8">
+                    Developing With a Passion While Exploring the World of Networks.
+                </p>
+                <a href="#about" class="bg-orange-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-orange-700 transition duration-300">LEARN MORE</a>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="w-64 h-64 md:w-80 md:h-80 bg-white rounded-full p-2 shadow-2xl overflow-hidden">
+                    <img src="https://placehold.co/800x800/e5e7eb/6b7280?text=Profile+Image" alt="Ahmed Ali Ahmed" class="w-full h-full object-cover rounded-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 md:py-32 bg-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 flex justify-center mb-8 md:mb-0">
+                <img src="https://placehold.co/600x600/f3f4f6/6b7280?text=About+Image" alt="Network-related image" class="rounded-3xl shadow-2xl w-full max-w-sm">
+            </div>
+            <div class="md:w-1/2 text-center md:text-left">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+                    About Us
+                </h2>
+                <h3 class="text-2xl font-semibold text-orange-600 mb-4">
+                    Passionate About Networking, Focused on Growth
+                </h3>
+                <p class="text-gray-600 mb-4">
+                    As a Computer Science student with a strong interest in network engineering, I'm dedicated to building scalable, secure, and efficient networks. My journey started with a curiosity for how devices communicate, which has now grown into a deep commitment to mastering networking technologies and protocols.
+                </p>
+                <p class="text-gray-600 mb-8">
+                    I have hands-on experience with tools like Cisco Packet Tracer and Wireshark, and I'm currently diving into advanced topics such as network security and cloud networking. My academic foundation in computer science gives me a strong base to understand both software and infrastructure sides of networking.
+                </p>
+                <a href="#contact" class="bg-blue-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition duration-300">Contact me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-32 bg-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What Services I'm Providing</h2>
+            <p class="text-gray-600 mb-12 max-w-3xl mx-auto">
+                Offering technical support, simulations, and network-based solutions for small projects and learning environments.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300">
+                    <h4 class="text-xl font-bold text-orange-600 mb-2">Network Configuration & Troubleshooting</h4>
+                    <p class="text-gray-600">
+                        I can design and simulate small to medium-sized networks using Cisco Packet Tracer. I troubleshoot connectivity issues, assign IPs, and configure switches and routers for learning and lab environments.
+                    </p>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300">
+                    <h4 class="text-xl font-bold text-orange-600 mb-2">Wireshark Packet Analysis</h4>
+                    <p class="text-gray-600">
+                        Experienced in using Wireshark to capture, analyze, and understand network traffic. I can help identify vulnerabilities or unusual behavior within a network and explain packet-level communication.
+                    </p>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300">
+                    <h4 class="text-xl font-bold text-orange-600 mb-2">Linux & Command Line Networking</h4>
+                    <p class="text-gray-600">
+                        I can work with basic networking commands on Linux, such as configuring interfaces, checking routing tables, and monitoring traffic. Ideal for students or beginners learning Linux networking.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 md:py-32 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">My Portfolio</h2>
+            <p class="text-gray-600 mb-12 max-w-3xl mx-auto">
+                A collection of practical lab projects and network simulations I've worked on during my academic journey.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-gray-100 rounded-2xl shadow-xl overflow-hidden group">
+                    <img src="https://placehold.co/600x400/f3f4f6/6b7280?text=Project+1" alt="Project 1" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-orange-600 mb-2">Network Simulation Project</h4>
+                        <p class="text-gray-600">
+                            A detailed simulation of a corporate network using Cisco Packet Tracer, including VLANs, routing protocols, and security configurations.
+                        </p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-gray-100 rounded-2xl shadow-xl overflow-hidden group">
+                    <img src="https://placehold.co/600x400/e5e7eb/6b7280?text=Project+2" alt="Project 2" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-orange-600 mb-2">Wireshark Traffic Analysis</h4>
+                        <p class="text-gray-600">
+                            An analysis report on captured network traffic to identify common security vulnerabilities and demonstrate packet-level communication.
+                        </p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-gray-100 rounded-2xl shadow-xl overflow-hidden group">
+                    <img src="https://placehold.co/600x400/d1d5db/6b7280?text=Project+3" alt="Project 3" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-orange-600 mb-2">Linux Networking Scripts</h4>
+                        <p class="text-gray-600">
+                            A collection of bash scripts for automating network tasks on Linux systems, such as monitoring bandwidth and configuring firewall rules.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 md:py-32 bg-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Let's Connect</h2>
+            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+                I'm available for freelance projects. Feel free to initiate a project and let's explore how we can collaborate.
+            </p>
+            <a href="mailto:your.email@example.com" class="bg-orange-600 text-white font-semibold py-4 px-12 rounded-full shadow-lg hover:bg-orange-700 transition duration-300">
+                COPY EMAIL
+            </a>
+            <p class="text-gray-500 mt-4 text-sm">your.email@example.com</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2024 Ahmed Ali Ahmed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    // Close mobile menu after clicking a link
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
